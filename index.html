@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>image information</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        padding: 30px;
+        background-color: #f5f5f5;
+    }
+
+    .container {
+        width: 500px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+    /* 按鈕設計 (h22 / R8) */
+    .btn {
+        margin-top: 10px;
+        height: 22px;
+        padding: 0 12px;
+        border: none;
+        border-radius: 8px;
+        background-color: #ff4f81;
+        color: blue;
+        font-size: 13px;
+        cursor: pointer;
+    }
+
+    .btn:hover {
+        background-color: #e63e6f;
+    }
+
+    .info {
+        margin-top: 15px;
+        display: none;
+        font-size: 14px;
+        color: #333;
+        border-top: 1px solid #ddd;
+        padding-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    
+    <!-- 使用你的圖片 -->
+    <img src="images.jpg" alt="lake view">
+
+    <button class="btn" onclick="toggleInfo()">顯示詳細資訊</button>
+
+    <div id="info" class="info">
+        <p><strong>標題：</strong>湖邊風景</p>
+        <p><strong>內容：</strong>一個人坐在木棧道上</p>
+        <p><strong>感覺：</strong>安靜</p>
+    </div>
+
+</div>
+
+<script>
+function toggleInfo() {
+    var info = document.getElementById("info");
+
+    if (info.style.display === "none") {
+        info.style.display = "block";
+    } else {
+        info.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
